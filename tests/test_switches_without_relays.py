@@ -189,6 +189,8 @@ def test_smart_sync_uses_virtual_state_without_relay(
     device.clear_events()
     trigger(device, button_pins[0])
     device.wait_for_cmd_send(1, ZCL_CLUSTER_ON_OFF, first_cmd)
+    if binded_mode == ZCL_ONOFF_CONFIGURATION_BINDED_MODE_RISE:
+        device.release_button(button_pins[0])
 
     device.clear_events()
     trigger(device, button_pins[0])
