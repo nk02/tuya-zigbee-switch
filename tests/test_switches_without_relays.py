@@ -162,21 +162,37 @@ def test_binding_commands_still_sent(
         ),
     ],
 )
-def test_smart_sync_degrades_to_toggle(
+def test_smart_sync_uses_virtual_state_without_relay(
     device: Device,
     button_pins: list[str],
     binded_mode: int,
     trigger,
     action: int,
 ):
-    """Without a valid relay, SmartSync/SmartOpposite falls back to plain Toggle."""
+    """Without a valid relay, SmartSync/SmartOpposite alternates explicit ON/OFF."""
     device.zcl_switch_mode_set(1, ZCL_ONOFF_CONFIGURATION_SWITCH_TYPE_MOMENTARY)
     device.zcl_switch_binding_mode_set(1, binded_mode)
     device.zcl_switch_actions_set(1, action)
     device.set_network(1)
+
+    first_cmd = (
+        ZCL_CMD_ONOFF_ON
+        if action == ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC
+        else ZCL_CMD_ONOFF_OFF
+    )
+    second_cmd = (
+        ZCL_CMD_ONOFF_OFF
+        if action == ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC
+        else ZCL_CMD_ONOFF_ON
+    )
+
     device.clear_events()
     trigger(device, button_pins[0])
-    device.wait_for_cmd_send(1, ZCL_CLUSTER_ON_OFF, ZCL_CMD_ONOFF_TOGGLE)
+    device.wait_for_cmd_send(1, ZCL_CLUSTER_ON_OFF, first_cmd)
+
+    device.clear_events()
+    trigger(device, button_pins[0])
+    device.wait_for_cmd_send(1, ZCL_CLUSTER_ON_OFF, second_cmd)
 
 
 def test_extra_switches_are_detached_when_relays_are_missing():

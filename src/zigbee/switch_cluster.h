@@ -30,6 +30,7 @@ typedef struct {
     hal_zigbee_attribute multistate_attr_infos[4];
     uint8_t              level_move_rate;
     uint8_t              level_move_direction;
+    uint8_t              virtual_on;
     led_t *              indicator_led;
 } zigbee_switch_cluster;
 

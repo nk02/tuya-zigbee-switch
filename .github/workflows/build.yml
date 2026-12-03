@@ -2,12 +2,20 @@ name: Build Firmware
 
 on:
   workflow_dispatch:
+    inputs:
+      board_filter:
+        description: 'Optional substring filter for board names (e.g. AVATTO)'
+        required: false
+        default: ''
 #  push:
 #    branches:
 #      - main
 #  pull_request:
 #    branches:
 #      - main
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -61,12 +69,18 @@ jobs:
         make tools/clean_z2m_index 
 
     - name: Build for all boards
+      env:
+        BOARD_FILTER: ${{ inputs.board_filter }}
       run: |
         source .venv/bin/activate
         yq -r 'to_entries | sort_by(.key)[] | "\(.key) \(.value.device_type) \(.value.build)"' device_db.yaml | while read ITER TYPE BUILD; do
 
           if [ "$BUILD" = "no" ]; then
             echo "Skipping $ITER as building this model is disabled in the db."
+            continue
+          fi
+
+          if [ -n "$BOARD_FILTER" ] && [[ "$ITER" != *"$BOARD_FILTER"* ]]; then
             continue
           fi
   

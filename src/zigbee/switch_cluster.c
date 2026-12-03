@@ -221,6 +221,26 @@ void switch_cluster_relay_action_off(zigbee_switch_cluster *cluster) {
     }
 }
 
+static uint8_t switch_cluster_smart_toggle_cmd(zigbee_switch_cluster *cluster) {
+    uint8_t state;
+
+    if (!switch_cluster_has_valid_relay(cluster) ||
+        cluster->relay_mode == ZCL_ONOFF_CONFIGURATION_RELAY_MODE_DETACHED) {
+        cluster->virtual_on = !cluster->virtual_on;
+        state = cluster->virtual_on;
+    } else {
+        zigbee_relay_cluster *relay_cluster =
+            &relay_clusters[cluster->relay_index - 1];
+        state = relay_cluster->relay->on;
+    }
+
+    if (cluster->action ==
+        ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC) {
+        return state ? ZCL_CMD_ONOFF_ON : ZCL_CMD_ONOFF_OFF;
+    }
+    return state ? ZCL_CMD_ONOFF_OFF : ZCL_CMD_ONOFF_ON;
+}
+
 // Send OnOff command to binded device based on ON position (position 1 in
 // ZCL docs)
 void switch_cluster_binding_action_on(zigbee_switch_cluster *cluster) {
@@ -245,19 +265,7 @@ void switch_cluster_binding_action_on(zigbee_switch_cluster *cluster) {
 
     case ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC:
     case ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_OPPOSITE:
-        if (!switch_cluster_has_valid_relay(cluster)) {
-            cmd_id = ZCL_CMD_ONOFF_TOGGLE;
-        } else {
-            zigbee_relay_cluster *relay_cluster =
-                &relay_clusters[cluster->relay_index - 1];
-            if (cluster->action ==
-                ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC)
-                cmd_id = (relay_cluster->relay->on) ? ZCL_CMD_ONOFF_ON
-                                                    : ZCL_CMD_ONOFF_OFF;
-            else
-                cmd_id = (relay_cluster->relay->on) ? ZCL_CMD_ONOFF_OFF
-                                                    : ZCL_CMD_ONOFF_ON;
-        }
+        cmd_id = switch_cluster_smart_toggle_cmd(cluster);
         break;
 
     default:
@@ -292,19 +300,7 @@ void switch_cluster_binding_action_off(zigbee_switch_cluster *cluster) {
 
     case ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC:
     case ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_OPPOSITE:
-        if (!switch_cluster_has_valid_relay(cluster)) {
-            cmd_id = ZCL_CMD_ONOFF_TOGGLE;
-        } else {
-            zigbee_relay_cluster *relay_cluster =
-                &relay_clusters[cluster->relay_index - 1];
-            if (cluster->action ==
-                ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC)
-                cmd_id = (relay_cluster->relay->on) ? ZCL_CMD_ONOFF_ON
-                                                    : ZCL_CMD_ONOFF_OFF;
-            else
-                cmd_id = (relay_cluster->relay->on) ? ZCL_CMD_ONOFF_OFF
-                                                    : ZCL_CMD_ONOFF_ON;
-        }
+        cmd_id = switch_cluster_smart_toggle_cmd(cluster);
         break;
 
     default:

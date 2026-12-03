@@ -315,6 +315,39 @@ def test_momentary_mode_onoff_commands_smart_opposite(
     assert len(momentary_device.zcl_list_cmds()) == 0
 
 
+def test_momentary_mode_detached_smart_sync_uses_virtual_state(
+    momentary_device: Device, relay_button_pair: RelayButtonPair
+):
+    momentary_device.zcl_switch_binding_mode_set(
+        relay_button_pair.switch_endpoint, ZCL_ONOFF_CONFIGURATION_BINDED_MODE_RISE
+    )
+    momentary_device.zcl_switch_relay_mode_set(
+        relay_button_pair.switch_endpoint, ZCL_ONOFF_CONFIGURATION_RELAY_MODE_DETACHED
+    )
+    momentary_device.zcl_switch_actions_set(
+        relay_button_pair.switch_endpoint,
+        ZCL_ONOFF_CONFIGURATION_SWITCH_ACTION_TOGGLE_SMART_SYNC,
+    )
+
+    momentary_device.zcl_relay_on(relay_button_pair.relay_endpoint)
+
+    momentary_device.clear_events()
+    momentary_device.press_button(relay_button_pair.button_pin)
+    assert momentary_device.zcl_relay_get(relay_button_pair.relay_endpoint) == "1"
+    momentary_device.wait_for_cmd_send(
+        relay_button_pair.switch_endpoint, ZCL_CLUSTER_ON_OFF, ZCL_CMD_ONOFF_ON
+    )
+    momentary_device.release_button(relay_button_pair.button_pin)
+
+    momentary_device.clear_events()
+    momentary_device.press_button(relay_button_pair.button_pin)
+    assert momentary_device.zcl_relay_get(relay_button_pair.relay_endpoint) == "1"
+    momentary_device.wait_for_cmd_send(
+        relay_button_pair.switch_endpoint, ZCL_CLUSTER_ON_OFF, ZCL_CMD_ONOFF_OFF
+    )
+    momentary_device.release_button(relay_button_pair.button_pin)
+
+
 # Level Control Commands Tests for Momentary Mode
 
 
