@@ -208,7 +208,7 @@
 
 // Scenes Cluster
 
-#define ZCL_CMD_SCENES_RECALL_SCENE            0x05
+#define ZCL_CMD_SCENES_RECALL_SCENE    0x05
 
 // Level Cluster
 
