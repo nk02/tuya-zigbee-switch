@@ -1,12 +1,12 @@
 [
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0001/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0001/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43527,
     "manufacturerCode": 4417,
-    "sha512": "f6306d817ef6e5da2c00427bf63cfc3ab1feca97c0823651985c2d8d76ea08b4ceaf93518a1ca0a6bbc329cb78550788689510273e4c20e8842a8b8a1612ff19",
+    "sha512": "92b8edf5dcd10edeefb486d22e82b6635ec6e05abd06b91efdaf8e4424b9e23a45c1c2b3e88b9be527739802f2545ed25837648fa77375973a6e3c3d8af4a8c0",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_4rbqgcuv",
@@ -17,13 +17,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0001/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0001/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "1dab5245509287e77645a332ee3606ca6635ff8193d43a080bdc21d84bc7b0a45ca24eda9bb10cf1db9586ce0bf5783f0c01b43b396bc5d9bc604455567b497c",
+    "sha512": "8ee9dbc40001e54be977c541c5b4ddbd20fc69951ee76b4c21995a7c39b45fcbffb0e740ea1f948ec455fe0999ed3b1a7e1ba2a1bd0bcc99486d7894923995eb",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_4rbqgcuv",
@@ -34,13 +34,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0002/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0002/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43528,
     "manufacturerCode": 4417,
-    "sha512": "35216fabeca3cb473ff2de2226426746313b99819787c9a527db02261467960c685cb1c96e49d63b430deb762302fcedbb200dc03e971439f75c284fcb2afa23",
+    "sha512": "b325b3c5f5e93b5d85515e8aedd654bbf5c51996c1250629a92a4a22a8ec2eac46a8ffaa56a00c82620b08bfe3bae2ace367115d9c35416905b39aebebd4576c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mtnpt6ws",
@@ -51,13 +51,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0002/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0002/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "1816d7f296846d939726110a1699945ef2d744151475f47800530f80ca940c80772ce93111722e859c3a1d2777ac4ef7bd147e15f8639bdd99dffdf46b101305",
+    "sha512": "065d18692ecc49c842c28009f16248da5b4822e40291184b02a47740868e3565b719d968aa270534b357b155c60ed0d36e5fe91dde9ed4cd2f4ff199b40ec8ee",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mtnpt6ws",
@@ -68,13 +68,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0003/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0003/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43543,
     "manufacturerCode": 4417,
-    "sha512": "76f5c94899d32a4c2b2407d86ba7a4cdc173240a76323eda8031751a03b0f7d84062ccff260a485142be87020a6486394b79b2398b28cd356f121554d25eedce",
+    "sha512": "60aa76bd0dec052e1b6c192a91349f6404e368e9284edfd9872ff97d6182ceb7663cd48b00720bfeb496ab82bd83df5defa58abb217991de28c70b599b44e405",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbic3ka3",
@@ -85,13 +85,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0003/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0003/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "b96bd0b684e487b72e82eca4626d0686d7d0073b876dcdf43afd97398766262d0b5436b43814b11be09bbf55be449b64eb1cfb730cc1eaf6a3eee221e8998f90",
+    "sha512": "67081c57a4d87f126e6e80c8ea05a3f07aff23168c932d6bb5b4e787068f43a744d7407806274087b3b9a3e9397e942bd4dc04ced80c22f98a3df611ec5b903c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbic3ka3",
@@ -102,13 +102,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182434,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0004/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183186,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0004/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43529,
     "manufacturerCode": 4417,
-    "sha512": "d04674d2cc48396f002488e370929d644ad3125d49fafc6017dd195423c69769c7e71abc8dd6846c44037a5dd207aae5a813a36140590ca7c7daf8615c9cf4ff",
+    "sha512": "be5c2466294ce107f575d93e2e6ba2556d1744a3271aee16a479a334ca59ca676efbc786eb255d5d8ccc99ee18aee7d7afcc1f053b62ccb2bbdbd510c482faf3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5ajpkyq6",
@@ -119,13 +119,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182434,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_A_TS0004/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183186,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_A_TS0004/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "08db8d0dc7a463942724856a6d3b6bda41195ca5b2321f82ff7f2572e57d5cd7a8baf8e4d3dbc0d2129c77eaa376f4a25e5a77aafd097381229e4f3c07034606",
+    "sha512": "69010f6d1778799da2d33253db8f95ec1a5ff458165a85541d6ef8996d24055460454e06680457d5a5509a43cba68b929ef90efd27e148cfe8f2d5bf782584a8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_5ajpkyq6",
@@ -136,13 +136,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_B_TS0003/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_B_TS0003/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43603,
     "manufacturerCode": 4417,
-    "sha512": "78dd7ad4ea25188085874e1f7c2d1a663f4c18d581a4e3ed314913e9d93b991b1c89eff94632b3b5ac6c53d84fad4cf840c5a125b947ab75ad55e4722b760dd0",
+    "sha512": "36e3613fdae33767336201ce6780976748bdeaeae5164906872de39d90cd13bf794905a50383c823f865c5321dffc7537e113eb05b17e32f738573933db74bd2",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_iv4eq7eh",
@@ -150,13 +150,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_B_TS0003/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_B_TS0003/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "94015a2fc3940edb674d8e3ec78a808622a2c458655ea7d4309713673f4fb751f1643cd0d47b3300e878c7d25a6a8579526c648ff8e4798b179c4c2cd90277b6",
+    "sha512": "39777ec489e3de21984f1993348a63824853368c579cb31cb73db15ce4335ef74bdf70ae0db879cc347a9268cf29b317c006e091daacd7fef6882373fe299714",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_iv4eq7eh",
@@ -164,13 +164,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182434,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_B_TS0004/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183186,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_B_TS0004/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43602,
     "manufacturerCode": 4417,
-    "sha512": "30c682f40e82955acbe0775fea7dc27b31744c9c031cec12b949356bf1b1ce8d2540303388c098234b4909b32dd506edb2940019abfd26c3df384dd5cf0f21db",
+    "sha512": "58408490bf229e68c1b349e02436db90d2468755fcc9bb8115fecd3aa7964e0a6cc748427f92c9c3ccedcf07d3abfdcba05caa94a7cf15fa2fa39c0aaca80736",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_3n2minvf",
@@ -178,13 +178,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182434,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_B_TS0004/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183186,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_B_TS0004/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "e7e2f350776b556d791addf270c0fd0eef8e705aba1849202a556b55c058c093012b22aba56bfb86cedb834a43a0224b2f74deb1cc93efe8f785836e0b23c557",
+    "sha512": "ccb81f53d118610b76ff63011f0d4f935ce3d874d49ab34839e1187706c5a8323addae99a5dfcda09ab60043ebfadbec1a6bdd99fea0b14486fa3ab5ffa5068d",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_3n2minvf",
@@ -192,13 +192,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_DRY_TS0001/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_DRY_TS0001/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43527,
     "manufacturerCode": 4417,
-    "sha512": "97b89342d9d0eeefb5d58cd620471ff04e67958b079cecc07f5c38120f9ddc81902a119715bb27424e89a01ec843eba4a1d6d799b0e069b726a1caac10124c40",
+    "sha512": "fdeb249198abf18de213ab77d59ae1d347ce2d67410994e82d10fa2ec134fbdcce432a8168f31bd367a9579367053ea67204ae96ba470c5d5bfaceaa75178097",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_gzggw2ia",
@@ -206,13 +206,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_DRY_TS0001/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_DRY_TS0001/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "36b9d25d4677eb9f1041ef1ebe75dff7287e5a66ea9e108057dd167305d970544db06c8ec83f9a8e2de11056cac827eb437fc04c26d321e2d1d309284aaef064",
+    "sha512": "57bfc8e95ddbc50bd72fa4a8af79825d129cb9a95ec5ed88adce045a7d026049128a4ceaeb5ec9542bf24f7e1a33170fb888765820ef6454b4e63e2b799042a8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_gzggw2ia",
@@ -220,13 +220,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0011/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0011/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43537,
     "manufacturerCode": 4417,
-    "sha512": "4ed5adfcf1a18ebeece9c8ca67529816696cd3dd9fedc963c04e1ba3757710c01f363535f394f9d335943842a53389c5992069fe24ecb232e10aa367a5427b49",
+    "sha512": "e34030e6ac9c829fc2f329fe54c67b2722fae2b67b039e7c5d43dd1db927e37dde1b630cf71575af78f20d3326e25edc2fe0bcc5f07cf605e0f7613b68c03ea3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbxsdd6k",
@@ -235,13 +235,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0011/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0011/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "221d6a24806496e18ba291d8cd38a89ebc9a94844c1f4c6a69c1ce731dd51c21ac63e0b98191f771513c1da6c9dd0f73eeb599e677f8074d4fba83853c9452a3",
+    "sha512": "ae6e1d611052439d18ddce6bb3b34342bf76e22b7a553e35aa90158f0d4360640b7bfc43faeb75a1248d3ea8e8306bb9029c81a790df8ca46c3c2e50c8f2d565",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_hbxsdd6k",
@@ -250,13 +250,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0012/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0012/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43530,
     "manufacturerCode": 4417,
-    "sha512": "35b66c8a33c7a394e91aaa5de2fd3c28d84d482eb3629d21014aff9857fb1decebc3fa3190131c7be4a3beec3d0fec5c0935099101ff396387d511d93c2223e0",
+    "sha512": "56ded46b79c48c03fd882530bcd498627a74811e5cb5e97803c4cb870e353293fbaecd21c7f70398a06c8ac06669c8891636084f2685b7f9a23ff60e831711b1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ljhbw1c9",
@@ -265,13 +265,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0012/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0012/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "2833214b093364276ce34e371bf688f4043fdf7ec28106fc6e94a7b441946ef05e480bd3f23f414763c1c2ca2d887bfad8f4572d4a53ca99984966a7741d4d95",
+    "sha512": "e2ba3985fea5a7e07353282f1a215f629c0c2ab52f15f38b70ff60a3bea2d0b3433613f92f0a2eac80739fc079c137fa219ec5902d62d829170c10fa7d817f59",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ljhbw1c9",
@@ -280,13 +280,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0012_1/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0012_1/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43613,
     "manufacturerCode": 4417,
-    "sha512": "83104f2115ab43c50f23d32393d04b108c9af1f5658c6fcefa5698bd52d059dca84f88550610b914e619d32b150776d0a84104855d43c370dbdf3cda7fa7774e",
+    "sha512": "277026b033d7d6363cc34fce4cf22f1bfb089442961c4b19cf5c17f48359db1f4a75245ddece8e614e6919fbb1bae53a055ae52deba7224346a2cfafa4d7838b",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kpatq5pq",
@@ -294,13 +294,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0012_1/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0012_1/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "c004a1a0f2114b0ad68a448f88c4d482d68819c121eadbc5dda22b162e6698f9627a270c55450cf3f242c7134977b8bb3e8eca0361f8f09239b856d3b9a07d63",
+    "sha512": "0e61302287debac8810072f8d02682a164ca8349d20a4432a82969fb880d044e01a273a87082c5b9ce8a2e9edd4d0386cca1cd7b45d451c9629588afe45a1b57",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_kpatq5pq",
@@ -308,13 +308,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0013/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0013/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43552,
     "manufacturerCode": 4417,
-    "sha512": "c1fb8e1f91d17a0730ff5a9490dfc206dc7b8bf9fde601d2c5b7b17d146bc9ff2c852d60896477e41a0a4d2795755b852f80fa168152e2036a80d5def5793ca4",
+    "sha512": "560359e9052eb683924209b84b10eb26b785ccfee883409c73b9a2f9c2ded755fe4808524535dc9e31fbff0ae394d52375c6439c850fc366396b87d256ba1fb1",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avotanj3",
@@ -322,13 +322,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/MODULE_AVATTO_TS0013/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/MODULE_AVATTO_TS0013/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "9613a7c922d867ca1e72bc62480d307f27fe6db6ee9da3ea4985333911a3744b5394bf7c09a4940370f8f02fe446dd63964e84eb3e8e8e880e78301b6fef28c0",
+    "sha512": "7722a2506968a28c5318c2138e5c27fabf2c3993018bb00f13841b5828ac8f2df00ddee453ba4b420ad6f5b0669fddb8813ccc56015d3cf9c4989458b7e4feb8",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avotanj3",
@@ -336,13 +336,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0001/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0001/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 45583,
     "manufacturerCode": 4417,
-    "sha512": "8175712c4de262d021a409f5bed6f5a998e03bebee632080b6608d7d925684a24692d3431c9acbb595f68199dd0b444f1bd6bd27e163d02c534d74ac0629625d",
+    "sha512": "f2c2798cd2d06d79c1800782bb4ed08508f1a48ed4a2ed28e7278009c0858ef4164dfa28dcf0c27ffeb77a700d187e8c48eb39a94eaf2a2b6cf5e60ee8418a63",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_w1tcofu8",
@@ -350,13 +350,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182402,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0001/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183154,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0001/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "71fb7f2f56875bec3b86b0b3c0bb85dab99afd903b60697bf3b6184b2a3fc4c194655f3a3916340ccce43698c719a197aed00afd3e18cafe97e023a871041a6a",
+    "sha512": "8bbc973ddd69bbf6c7b3e67c12e0cd6372db45e8027a04d41db0f4631c35ed77f681ae6a60b1e9b20bf4d3eaa7dcbae7b37d54b3a20aac81875852e3e50825e3",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_w1tcofu8",
@@ -364,13 +364,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0002/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0002/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 45584,
     "manufacturerCode": 4417,
-    "sha512": "a340fc467f585ac199cd42c571da2cf3b396e848ed62dfc1942facf308fd50ac7dd372089be07ef6a8ed2034661972dd70381ea084244ab0e439c6a8e95b1f00",
+    "sha512": "8df5ea1ebae68d2a102bf4a9968bd772319e0a87c39aa84f15144af5cafb57deeabe1ba7df29299cc39435b35edb3434b0a071bd8a42d91f0bc498712fb798a7",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ogpla3lh",
@@ -378,13 +378,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0002/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0002/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "5fd2e30ecaabb802fd95eb5a6ec304cce28dd237a1cbb41b0193a1038566b448fbedd153f0b92d62731d057fcb1ad4296b405606a3ac6c8609dd0d43628a74c4",
+    "sha512": "a77292d67b57b3deda1b727d21364e301eb3320b2727a06ace460dae126b9ad9e4099169d49f473e38d11799235b2328dd09210099a1e584b09c2a86574b9974",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_ogpla3lh",
@@ -392,13 +392,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0003/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0003/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43542,
     "manufacturerCode": 4417,
-    "sha512": "a51d70ca8e25d53fa2c011166fd11228191232d1cd9e45e86506ab3df66719a19f30d7faf8220db2064a827854e0c588ee26a13cb5bc987262b989517eb9b0cb",
+    "sha512": "ad19f7b3567c378b32ce9dab4f142a278233e73eb71a0e28a1a8ac00be22b8260430a8e8e3b51878a5757c8246389f6304cc8b590fafc7fd7ac0850067967e9a",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avky2mvc",
@@ -407,13 +407,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182418,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0003/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183170,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0003/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "29749a26c3ee3642df763d182b76d41092f128ca33638e1002764a0aa285d5b9fb563522c62017c056e8f011ec999ff75ac1b21bb6d63a8198b892b46e03536d",
+    "sha512": "7e4d5b5d6341dd71c370b6d5bd77579b035173949c912b4a5e5ee714a3684916947255139b0a38c04472f9aaec81a0c96430c9ed3f4391ef7847ff4f74898240",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_avky2mvc",
@@ -422,13 +422,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824.zigbee",
-    "fileVersion": 285487104,
-    "fileSize": 182434,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0004/tlc_switch-1.1.4-46a1c824.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b.zigbee",
+    "fileVersion": 285552640,
+    "fileSize": 183186,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0004/tlc_switch-1.1.5-66e87d6b.zigbee",
     "imageType": 43611,
     "manufacturerCode": 4417,
-    "sha512": "328d65198a27aa20c26f6077b316c890db3648025c2828327df6c7601558eaed4a11b38486edb5b5f9c169a2468302c4085c3fbc26a657aa8c7272c4312b39d7",
+    "sha512": "e1446fe0e10193fadd0eb2e96a8890edcc187d1c6d0e984eaf2115bcce7839cbf923a6f9d1138f4e8618c13f72ef2f8c293aa009cc8e40e412b3b625e7c5d6f6",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_eeswvvtm",
@@ -436,13 +436,13 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileName": "tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 182434,
-    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/7f6765329d2414e6d1ff94d6292df32ad2da4bdd/bin/router/SWITCH_AVATTO_TOUCH_TS0004/tlc_switch-1.1.4-46a1c824-from_tuya.zigbee",
+    "fileSize": 183186,
+    "url": "https://github.com/nk02/tuya-zigbee-switch/raw/refs/heads/main/bin/router/SWITCH_AVATTO_TOUCH_TS0004/tlc_switch-1.1.5-66e87d6b-from_tuya.zigbee",
     "imageType": 54179,
     "manufacturerCode": 4417,
-    "sha512": "4bc2a26a822d931b48ba50333c75b2257fd0454ab18a2e207f998b0a892d515ecfd953d94563ddf4f2c2966a55c0a5b521f39811fe785d53647fc59aa06255b1",
+    "sha512": "719f524d06718b76f0fcb3622397ad6f075517df3c10dbe10c8a1bead7f8e5ba40657ee64b14c8dcd244b94de5d0763d3d3dce8c052a1113b6d4b6200a9b8234",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_eeswvvtm",
