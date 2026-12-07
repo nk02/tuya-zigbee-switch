@@ -106,6 +106,53 @@ const romasku = {
             valueMax: 255,
             entityCategory: "config",
         }),
+    sceneMode: (name, endpointName) =>
+        enumLookup({
+            name,
+            endpointName,
+            lookup: { disabled: 0, on_scene: 1, on_scene_long_cycle: 2, click_cycle: 3 },
+            cluster: "genOnOffSwitchCfg",
+            attribute: { ID: 0xff06, type: 0x30 }, // Enum8
+            description: `Zigbee scene binding mode (requires binding genScenes to group):
+            - disabled: normal On/Off binding
+            - on_scene: ON recalls scene_id, OFF sends OFF, long press dims
+            - on_scene_long_cycle: ON recalls scene, OFF sends OFF, long press cycles scenes
+            - click_cycle: each click cycles scenes directly`,
+            entityCategory: "config",
+        }),
+    sceneGroupId: (name, endpointName) =>
+        numeric({
+            name,
+            endpointNames: [endpointName],
+            cluster: "genOnOffSwitchCfg",
+            attribute: { ID: 0xff07, type: 0x21 }, // uint16
+            description: "Zigbee Group ID for scene recall",
+            valueMin: 0,
+            valueMax: 65535,
+            entityCategory: "config",
+        }),
+    sceneId: (name, endpointName) =>
+        numeric({
+            name,
+            endpointNames: [endpointName],
+            cluster: "genOnOffSwitchCfg",
+            attribute: { ID: 0xff08, type: 0x20 }, // uint8
+            description: "Starting Zigbee Scene ID",
+            valueMin: 0,
+            valueMax: 255,
+            entityCategory: "config",
+        }),
+    sceneCount: (name, endpointName) =>
+        numeric({
+            name,
+            endpointNames: [endpointName],
+            cluster: "genOnOffSwitchCfg",
+            attribute: { ID: 0xff09, type: 0x20 }, // uint8
+            description: "Number of consecutive scenes to cycle",
+            valueMin: 1,
+            valueMax: 32,
+            entityCategory: "config",
+        }),
     pressAction: (name, endpointName) =>
         enumLookup({
             name,
@@ -473,6 +520,10 @@ const definitions = [
             romasku.bindedMode("{{switchName}}_binded_mode", "{{switchName}}"),
             romasku.longPressDuration("{{switchName}}_long_press_duration", "{{switchName}}"),
             romasku.levelMoveRate("{{switchName}}_level_move_rate", "{{switchName}}"),
+            romasku.sceneMode("{{switchName}}_scene_mode", "{{switchName}}"),
+            romasku.sceneGroupId("{{switchName}}_scene_group_id", "{{switchName}}"),
+            romasku.sceneId("{{switchName}}_scene_id", "{{switchName}}"),
+            romasku.sceneCount("{{switchName}}_scene_count", "{{switchName}}"),
             {% endfor %}
             {% for relayName in device.relayIndicatorNames %}
             romasku.relayIndicatorMode("{{relayName}}_indicator_mode", "{{relayName}}"),

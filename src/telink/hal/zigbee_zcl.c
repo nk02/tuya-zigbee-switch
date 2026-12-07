@@ -200,7 +200,8 @@ void telink_zigbee_hal_zcl_init(hal_zigbee_endpoint *endpoints,
                 out_cluster_ptr++;
                 endpoint_desc_ptr->app_out_cluster_count++;
             }
-            if (cluster->cluster_id == ZCL_CLUSTER_OTA) {
+            if (cluster->cluster_id == ZCL_CLUSTER_OTA ||
+                (cluster->cluster_id == ZCL_CLUSTER_SCENES && !cluster->is_server)) {
                 continue;
             }
             cluster_info_ptr->clusterId           = cluster->cluster_id;

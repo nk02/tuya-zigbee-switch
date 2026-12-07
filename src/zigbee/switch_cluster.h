@@ -17,6 +17,13 @@ typedef struct {
 } zigbee_switch_cluster_config;
 
 typedef struct {
+    uint8_t  scene_mode;
+    uint16_t scene_group_id;
+    uint8_t  scene_id;
+    uint8_t  scene_count;
+} zigbee_switch_scene_config;
+
+typedef struct {
     uint8_t              switch_idx;
     uint8_t              endpoint;
     uint8_t              mode;
@@ -25,12 +32,17 @@ typedef struct {
     uint8_t              relay_index;
     uint8_t              binded_mode;
     button_t *           button;
-    hal_zigbee_attribute attr_infos[8];
+    hal_zigbee_attribute attr_infos[12];
     uint16_t             multistate_state;
     hal_zigbee_attribute multistate_attr_infos[4];
     uint8_t              level_move_rate;
     uint8_t              level_move_direction;
     uint8_t              virtual_on;
+    uint8_t              scene_mode;
+    uint16_t             scene_group_id;
+    uint8_t              scene_id;
+    uint8_t              scene_count;
+    uint8_t              scene_idx;
     led_t *              indicator_led;
 } zigbee_switch_cluster;
 
